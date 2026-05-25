@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Razor2_19881837.props" />
+</Project>
